@@ -1,0 +1,115 @@
+{
+  "name": "claudia-gemini-kit",
+  "title": "Claudia-Gemini-Kit: Pompeii & Photopia",
+  "scale": "studio",
+  "song": "audio/song.wav",
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "audio_source": {
+    "engine": "lyria",
+    "lead_stem": "audio/stems/vocals.wav",
+    "rest_stem": "audio/stems/other.wav",
+    "group_stem": null
+  },
+  "lead": {
+    "canon": "a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one #D97757 clay-orange streak through the bangs on her right side (viewer's left), and a small flat #D97757 clay-orange eight-pointed star hair clip above her left ear",
+    "far": "a Caucasian American woman in her late twenties with pale skin and a glossy black blunt jaw-length bob with heavy straight bangs and one #D97757 clay-orange streak"
+  },
+  "look": {
+    "mode": "native",
+    "accent": "#D97757",
+    "sheet": "https://claudia.gallery/kit/claudia-face-sheet.png",
+    "body_sheet": "https://claudia.gallery/kit/claudia-reference-sheet.png"
+  },
+  "worlds": {
+    "pompeii": {
+      "id": "pompeii",
+      "label": "Pompeii Ash & Basalt",
+      "palette": [
+        "#D97757",
+        "#2B2420",
+        "#8C7A6B",
+        "#C95A2B"
+      ],
+      "atmosphere": "sun-baked Roman basalt stones, ancient ruins, colonnades, fine volcanic ash motes in oblique golden-amber light, no modern signage",
+      "camera_default": "slow dolly or gentle drift with natural movement",
+      "flow_template": "shot_explorer",
+      "stills_model": "nano-banana-3",
+      "video_model": "seedance-2.5"
+    },
+    "photopia": {
+      "id": "photopia",
+      "label": "Photopia Light & Refraction",
+      "palette": [
+        "#D97757",
+        "#141A26",
+        "#7FB3D5",
+        "#E6D5B8"
+      ],
+      "atmosphere": "luminous architectural light spaces, clean geometric surfaces, prism refractions, layered depth planes, balanced highlights",
+      "camera_default": "smooth parallax drift or stereo wigglegram loop",
+      "flow_template": "wigglegram",
+      "stills_model": "nano-banana-3",
+      "video_model": "seedance-2.5"
+    }
+  },
+  "scenes": [
+    {
+      "id": "pompeii_colonnade_01",
+      "world": "pompeii",
+      "title": "Pompeii Basalt Colonnade",
+      "t0": 0.0,
+      "t1": 12.0,
+      "framing": "medium shot",
+      "action": "She walks along the stone colonnade as fine ash motes drift in golden-amber light.",
+      "flow_template": "shot_explorer",
+      "lines": [
+        "L01"
+      ]
+    },
+    {
+      "id": "photopia_prism_01",
+      "world": "photopia",
+      "title": "Photopia Light Gallery",
+      "t0": 12.0,
+      "t1": 24.0,
+      "framing": "medium close-up",
+      "action": "Suspended prisms refract light around her as she moves smoothly with the beat.",
+      "flow_template": "wigglegram",
+      "lines": [
+        "L02"
+      ]
+    }
+  ],
+  "flow": {
+    "character_preset_fallback": "the_familiar",
+    "templates_enabled": [
+      "create_character",
+      "shot_explorer",
+      "wigglegram"
+    ]
+  },
+  "live_api": {
+    "enabled": true,
+    "model": "gemini-live-1",
+    "store": false,
+    "inline_only": true,
+    "max_frame_fps": 1,
+    "auto_reconnect": true
+  },
+  "budget": {
+    "max_usd": 25.0,
+    "confirm_over_usd": 5.0,
+    "frozen": false
+  },
+  "gates": {
+    "song_picked_by_ear": false,
+    "face_approved": false,
+    "board_approved": false,
+    "prompts_approved": false,
+    "v1_approved": false
+  }
+}

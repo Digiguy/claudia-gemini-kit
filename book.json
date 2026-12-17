@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "project": "claudia-gemini-kit",
+  "video_model": "seedance-2.5",
+  "defaults": {
+    "lead_in": 0.7,
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "sound": true
+  },
+  "stills": {
+    "P01": {
+      "world": "pompeii",
+      "aspect": "16:9",
+      "quality": "high",
+      "prompt": "A cinematic 35mm film still, medium shot, 16:9 widescreen framing: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin with light freckles, a glossy black blunt jaw-length bob with heavy straight bangs, a single #D97757 clay-orange streak through the bangs on her right side (viewer's left), and a small flat #D97757 clay-orange eight-pointed star hair clip above her left ear; no headset microphone, no extra orange accents. Standing in a Pompeii stone colonnade with fine volcanic ash motes and golden-amber light. Picture fills the whole frame edge to edge. No text, no letters, no logos, no borders."
+    },
+    "PH01": {
+      "world": "photopia",
+      "aspect": "16:9",
+      "quality": "high",
+      "prompt": "A cinematic 35mm film still, medium close-up, 16:9 widescreen framing: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin with light freckles, a glossy black blunt jaw-length bob with heavy straight bangs, a single #D97757 clay-orange streak through the bangs on her right side (viewer's left), and a small flat #D97757 clay-orange eight-pointed star hair clip above her left ear; no headset microphone, no extra orange accents. Inside a luminous Photopia light gallery with clean geometric architecture and subtle glass prism refractions. Picture fills the whole frame edge to edge. No text, no letters, no logos, no borders."
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "kind": "sung",
+      "world": "pompeii",
+      "first_frame": "P01",
+      "camera": "slow dolly forward with natural movement",
+      "lines": [
+        "L01"
+      ]
+    },
+    {
+      "id": "S02",
+      "kind": "silent",
+      "world": "photopia",
+      "first_frame": "PH01",
+      "duration": 6,
+      "events": [
+        "0-3s: she turns toward the prism light with a calm, warm expression.",
+        "3-6s: she gestures gently as light refracts across the room."
+      ],
+      "camera": "gentle parallax drift"
+    }
+  ]
+}

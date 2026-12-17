@@ -1,0 +1,24 @@
+CLAUDIA #D97757 CANON & STANDING MODIFIERS
+============================================
+
+1. VISUAL IDENTITY
+- Age & build: Grown adult woman in her late twenties (28-year-old framing),
+  angular adult face, defined cheekbones, strong jawline, pale skin with light freckles.
+- Hair: Glossy black blunt jaw-length bob with straight bangs.
+- Streak: Single #D97757 clay-orange streak through the bangs on her right side
+  (viewer's left). Never two streaks.
+- Hair clip: Small flat #D97757 eight-pointed star hair clip above her left ear.
+- Color isolation: Keep #D97757 focused on the streak and star clip; avoid
+  accidental orange bleed across clothing or background unless intended.
+- Mic: No headset mic unless explicitly part of the look.
+
+2. REFERENCE SHEETS
+- Face sheet: https://claudia.gallery/kit/claudia-face-sheet.png
+  (JPEG: https://claudia.gallery/kit/claudia-face-sheet.jpg)
+- Face and body sheet: https://claudia.gallery/kit/claudia-reference-sheet.png
+
+3. PROMPT & MOTION MODIFIERS
+- Write concrete movement per segment/beat rather than posture-freezing rules
+  ("head upright, no tilt").
+- Keep expression warm and alive unless a scene requires a different register.
+- Never approve paid renders on silence; require explicit gate confirmation.

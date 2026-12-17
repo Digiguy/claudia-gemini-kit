@@ -1,0 +1,23 @@
+CLAUDIA-GEMINI-KIT :: LLM REFERENCE (LLM.txt)
+=============================================
+
+PURPOSE
+Static reference for building and iterating on Claudia (#D97757) music video
+assets and workflows using Gemini / Gemini Live (gemini-live-1), Nano Banana 3,
+Google Flow, PhotoPea, Pompeii & Photopia worlds, and claudia-kit contracts.
+
+CORE CHARACTER RULES (#D97757)
+- Adult late-twenties framing (28-year-old Caucasian American woman; never "young").
+- Glossy black blunt jaw-length bob with heavy straight bangs.
+- Exactly one #D97757 clay-orange streak in the bangs on her right side (viewer's left).
+- Small flat #D97757 eight-pointed star hair clip above her left ear.
+- No headset microphone unless specified by the look.
+- Edge-to-edge framing; no drawn borders, frames, or unrequested text/logos.
+
+WORKFLOW STAGES
+1. Lyrics, audio & stem timing (songmap / beat map / line table).
+2. Still generation & edits in Nano Banana 3 using face/body reference sheets.
+3. Optional PhotoPea layer/mask/composite cleanup.
+4. Motion & camera angle exploration in Google Flow (create_character, shot_explorer, wigglegram).
+5. Live director review & checkpoint gating via Gemini Live (gemini-live-1) with spend caps.
+6. Alignment, cut assembly, loudness/flash checks, and publishing.

@@ -58,3 +58,46 @@
 - **Gemini Live (`gemini-live-1`):** Supports real-time voice and inline frame critique plus structured tool calls (`set_checkpoint_gate`, `assign_scene_world`, `queue_dry_run_check`), with `store: false` and reconnection handling (`interaction.requires_reconnection` / `GoAway`).
 - **Human Checkpoints:** Silence never approves paid generation; require explicit human sign-off on song selection by ear, face/canon approval, storyboard/board review, spend/prompt approval, and v1 review.
 - **Deterministic Kit & Repo State:** Pair creative planning with `claudia-kit` timing/sync/cut steps, spend caps (`budget.frozen` / `max_usd`), and GitHub repository version control.
+
+---
+
+<!-- Source: sets/pompeii.md -->
+# Set Work: Pompeii (`pompeii`)
+
+## Environment & Architecture
+- Ancient Roman basalt stonework, weathered colonnades, archways, and stone courtyards dusted with fine volcanic ash.
+- Grounding and scale: realistic stone contact, natural shadow falloff, no floating props, no modern signs or contemporary vehicles.
+
+## Lighting & Atmosphere
+- Warm afternoon or golden-hour directional light filtering through ruins with subtle floating ash motes and soft shadows.
+- Watch warm/amber or terracotta grading so Claudia's `#D97757` bang streak and eight-pointed star hair clip remain distinct and legible.
+
+## Camera & Motion Rules
+- Use steady camera moves (slow dolly, gentle drift, or `shot_explorer` angle variations) tied to musical phrasing or beats.
+
+---
+
+<!-- Source: sets/photopia.md -->
+# Set Work: Photopia (`photopia`)
+
+## Environment & Architecture
+- Luminous architectural light spaces with clean geometry, glass/prism refractions, layered depth planes, and reflective/translucent surfaces.
+- Keep backgrounds uncluttered so Claudia's silhouette, `#D97757` hair streak, and left-ear `#D97757` star clip read cleanly.
+
+## Lighting & Atmosphere
+- Balanced cool-to-warm light contrast with clean specular highlights and subtle atmospheric depth.
+- Avoid excessive strobing or harsh flash transitions that violate photosensitivity thresholds.
+
+## Camera & Motion Rules
+- Pair smooth parallax or `wigglegram` motion with clear focal framing and consistent light planes across cuts.
+
+---
+
+<!-- Source: modifiers/canon-and-style.md -->
+# Standing Modifiers: Claudia Canon & Production Style
+
+1. **Identity & Age:** 28-year-old / late-twenties adult framing; angular adult face, defined cheekbones, strong jawline, pale skin with light freckles. Never use "young" or childlike/under-age cues.
+2. **Signature `#D97757` Accents:** Single `#D97757` clay-orange streak through the bangs on her right side (viewer's left) and a small flat `#D97757` eight-pointed star hair clip above her left ear. No second streak and no stray orange accents unless explicitly specified.
+3. **Headset Mic Rule:** Omit headset microphones unless the active look explicitly includes one.
+4. **Motion Over Freeze Rules:** Write natural physical movement per beat/second instead of rigid posture-freezing rules.
+5. **Spend & Checkpoint Discipline:** Silence never approves paid spend; enforce `budget.frozen` and explicit human approval gates.

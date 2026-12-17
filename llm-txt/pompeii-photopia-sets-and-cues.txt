@@ -1,0 +1,23 @@
+POMPEII & PHOTOPIA SET WORKS, CUES & MODIFIERS
+==============================================
+
+WORLD 1: POMPEII (pompeii)
+- Setting: Roman basalt stones, weathered colonnades, archways, ruins with fine
+  volcanic ash motes and warm amber/golden-hour light.
+- Motion & framing: Measured camera drift or slow push with ambient dust/ash
+  motion; keep architecture grounded with no modern signage.
+- #D97757 rule: Preserve crisp #D97757 bang streak and left-ear star clip against
+  warm stone and ash tones.
+
+WORLD 2: PHOTOPIA (photopia)
+- Setting: Luminous architectural light spaces, clean geometric planes, glass and
+  prism refractions, layered depth planes.
+- Motion & framing: Smooth parallax drift or stereo wigglegram loop with clean
+  composition and controlled contrast.
+- #D97757 rule: Use #D97757 streak and star clip as a clear focal accent.
+
+NANO BANANA 3 & GOOGLE FLOW CUE PATTERN
+- Still stage: Combine framing, lens/optics, lighting, material/surface cues,
+  and scene modifiers in natural sentences; use explicit edit locks for variants.
+- Motion stage: Animate approved stills in Google Flow with clear camera motion,
+  environmental movement, and consistent identity/set preservation.
