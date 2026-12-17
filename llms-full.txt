@@ -1,0 +1,60 @@
+# Claudia-Gemini-Kit Full Corpus
+
+<!-- Source: md/claudia-canon-d97757.md -->
+# Claudia Canon & #D97757 Rules
+
+## Identity & Constants
+- **Subject Framing:** 28-year-old / late-twenties adult framing (never "young" or under-age cues), angular adult face, defined cheekbones, strong jawline, pale skin with light freckles.
+- **Hair:** Glossy black blunt jaw-length bob with heavy straight bangs.
+- **Signature `#D97757` Accents:**
+  - One `#D97757` clay-orange streak through the bangs on her right side (viewer's left). Never two streaks.
+  - One small flat `#D97757` eight-pointed star hair clip above her left ear.
+  - Keep `#D97757` restricted to these two accents unless a specific look explicitly calls for more; avoid unrequested orange bleed elsewhere.
+- **Microphone Rule:** Do not include a headset microphone unless the active look specifies one.
+
+## Reference Sheets
+- **Face Sheet:** `https://claudia.gallery/kit/claudia-face-sheet.png` (JPEG: `https://claudia.gallery/kit/claudia-face-sheet.jpg`)
+- **Face & Body Sheet:** `https://claudia.gallery/kit/claudia-reference-sheet.png`
+
+## Prompt & Visual Guardrails
+- Describe concrete movement in takes rather than posture-freezing rules ("head upright, no tilt").
+- Avoid stacking cold/ironic mood adjectives that flatten expression; keep warm/alive register unless a shot requires otherwise.
+- Require edge-to-edge framing with no drawn borders, frames, or unrequested text/logos.
+
+---
+
+<!-- Source: md/flow-nanobanana-cues.md -->
+# Gemini, Flow & Nano Banana 3 Cues
+
+## Playbook Structure
+- **Nano Banana 3 Stills & Edits:** Combine camera framing, lens/optics, lighting setups, film/sensor grain, surface/material cues, and scene modifiers in natural descriptive sentences. Use edit locks (preserving face, pose, architecture, lighting, or keeping everything else identical) when iterating on shots.
+- **Google Flow Motion & Continuity:** Use approved stills as keyframes/ingredients and pair camera movement, environmental motion, weather/lighting, and optional audio/SFX cues in full sentences.
+
+## Recommended Two-Stage Pattern
+1. **Generate or Edit Keyframe Stills (Nano Banana 3):** Lock Claudia's `#D97757` streak and star clip, set framing/lens/lighting/materials, and inspect at full size before animating.
+2. **Animate & Explore Angles (Google Flow):** Bring approved frames into Flow templates (`create_character`, `shot_explorer`, `wigglegram`) with clean motion cues and edit preservation.
+
+---
+
+<!-- Source: md/pompeii-photopia-sets.md -->
+# Pompeii & Photopia Scene Sets
+
+## World 1: Pompeii (`pompeii`)
+- **Visual Direction:** Sun-baked Roman basalt stones, ancient ruins, colonnades, fine volcanic ash motes in oblique golden-amber light.
+- **Camera & Motion:** Measured camera drift or slow push paired with environmental dust/ash motion; avoid modern signage or anachronistic clutter.
+- **Accent Guardrail:** Keep `#D97757` crisp on Claudia's bang streak and left-ear star clip while preventing warm ash/amber lighting from washing out contrast.
+
+## World 2: Photopia (`photopia`)
+- **Visual Direction:** Luminous architectural light spaces, clean geometric surfaces, prism refractions, layered depth planes, and crisp highlights.
+- **Camera & Motion:** Smooth parallax drift or stereo wigglegram motion loops anchored to clean framing and consistent light planes.
+- **Accent Guardrail:** Use `#D97757` on Claudia's streak and star clip as a focal counterpoint against architectural light and glass surfaces.
+
+---
+
+<!-- Source: md/gemini-live-workflow.md -->
+# Gemini Live & Kit Workflow
+
+## Orchestration & Checkpoints
+- **Gemini Live (`gemini-live-1`):** Supports real-time voice and inline frame critique plus structured tool calls (`set_checkpoint_gate`, `assign_scene_world`, `queue_dry_run_check`), with `store: false` and reconnection handling (`interaction.requires_reconnection` / `GoAway`).
+- **Human Checkpoints:** Silence never approves paid generation; require explicit human sign-off on song selection by ear, face/canon approval, storyboard/board review, spend/prompt approval, and v1 review.
+- **Deterministic Kit & Repo State:** Pair creative planning with `claudia-kit` timing/sync/cut steps, spend caps (`budget.frozen` / `max_usd`), and GitHub repository version control.

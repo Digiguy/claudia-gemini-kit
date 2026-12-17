@@ -1,0 +1,14 @@
+# Claudia-Gemini-Kit Knowledge Index
+
+> Static GitHub Pages knowledge base for Claudia (#D97757), Gemini Live orchestration, Nano Banana 3, Google Flow, and Pompeii & Photopia scene workflows.
+
+## Core Markdown Docs
+
+- [Claudia Canon & #D97757 Rules](./md/claudia-canon-d97757.md): Visual constants, #D97757 streak and star clip rules, and reference sheet URLs.
+- [Gemini, Flow & Nano Banana 3 Cues](./md/flow-nanobanana-cues.md): Shot, camera, lighting, and modifier structure for Nano Banana 3 and Google Flow.
+- [Pompeii & Photopia Scene Sets](./md/pompeii-photopia-sets.md): World profiles, palettes, lighting, and scene modifiers for Pompeii and Photopia.
+- [Gemini Live & Kit Workflow](./md/gemini-live-workflow.md): Live session rules, checkpoint gates, spend controls, and pipeline stages.
+
+## Full Corpus
+
+- [Full Consolidated Knowledge](./llms-full.txt): Complete single-file Markdown export of all project notes and playbooks.
