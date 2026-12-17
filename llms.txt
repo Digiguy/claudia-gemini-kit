@@ -12,6 +12,7 @@
 - [Pompeii Set Specification](./sets/pompeii.md): Detailed set rules, camera guidance, and #D97757 lighting notes for Pompeii.
 - [Photopia Set Specification](./sets/photopia.md): Detailed set rules, camera guidance, and #D97757 lighting notes for Photopia.
 - [Canon & Style Modifiers](./modifiers/canon-and-style.md): Standing rules for identity preservation, movement, and budget gates.
+- [Nano Banana Prompt Reminder & Sections](./modifiers/nano-banana-prompt-reminder.md): Reminder to pull wording from the deployed GitHub Pages site and structure prompts into workflow sections.
 
 ## LLM Text Files
 

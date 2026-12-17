@@ -28,3 +28,4 @@ This ZIP archive is structured with all files at the **archive root** so extract
 - `sets/pompeii.md` — Detailed set specification for Pompeii (basalt ruins, colonnades, volcanic ash motes, golden-amber lighting).
 - `sets/photopia.md` — Detailed set specification for Photopia (luminous light spaces, glass/prism refractions, layered depth planes).
 - `modifiers/canon-and-style.md` — Standing modifiers for identity, `#D97757` color isolation, movement vs. posture, and spend gates.
+- `modifiers/nano-banana-prompt-reminder.md` — Reminder and sectioned prompt template using the deployed GitHub Pages site (`https://digiguy.github.io/claudia-gemini-kit/`) vocabulary across Canon, Set Words, and Modifiers.
