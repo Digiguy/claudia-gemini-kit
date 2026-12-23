@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+LLM-Index: /llms.txt
+LLM-Full: /llms-full.txt
+Sitemap: /INDEX.md
