@@ -1,13 +1,13 @@
 ---
-title: Outsider Claudette — GeminiClaudiaKit Repository Landing README
-kit: GeminiClaudiaKit
-root: .GeminIChat/GeminiClaudiaKit
+title: Outsider Claudette — Claudia Gemini Kit Repository Landing README
+kit: Claudia Gemini Kit
+root: .GeminIChat/Claudia Gemini Kit
 official_canon: false
 country: Canada
-Tags: [outsider-claudette, readme, gemini-claudia-kit, nano-banana-3, stems, canada-only]
+Tags: [outsider-claudette, readme, claudia-gemini-kit, nano-banana-3, stems, canada-only]
 ---
 
-# Outsider Claudette — GeminiClaudiaKit
+# Outsider Claudette — Claudia Gemini Kit
 
 > **Provenance Lock:** Independent outside-orbit creation (`official_canon: false`). No official canon affiliation, no "Official" or "SlopCore" piggybacking, and country-level **Canada** provenance only (zero provinces, regions, cities, coordinates, or addresses).
 
@@ -22,7 +22,7 @@ Download the generated Nano Banana / Recraft assets locally into `gemini-claudia
 ## App-to-App Workflow (Refined)
 
 ```text
-Google Drive (.GeminIChat/INDEX.md)
+Google Drive (.GeminIChat/Claudia Gemini Kit / INDEX.md)
    ├──▶ NotebookLM (Act/Chapter Treatments & Continuity)
    ├──▶ Pomelli (#141416/#18181B, #E04836, #D97757 Palette Lock)
    └──▶ Nano Banana 3 (cel_noir_30pack Plates & Turnarounds)
@@ -43,4 +43,4 @@ Google Drive (.GeminIChat/INDEX.md)
 * **Bus 2 — Hits & Foley (`Bus2_HitsFoley`):** Brass stingers, footsteps, and vault impacts spotted to `#GoogleFlow`.
 * **Bus 3 — VO & Snark (`Bus3_VOSnark`):** Isolated dry narration and `[SNARK_FLAG]` (`VERIFIED: false`) stingers.
 * **Bus 4 — Ident & Tail (`Bus4_Tail`):** Chapter tails and ledger slates for NLE / Google Neon conform.
-* **Reference Notes:** See `Producer_Flow_Notes.md` in this directory.
+* **Reference Notes:** See `Producer_Flow_Notes.md` and `ref.md` in this directory.
