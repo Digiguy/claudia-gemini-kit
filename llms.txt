@@ -1,26 +1,28 @@
-# Claudia-Gemini-Kit Knowledge Index
+# claudia-gemini-kit (GeminiClaudiaKit)
 
-> Static GitHub Pages knowledge base for Claudia (#D97757), Gemini Live orchestration, Nano Banana 3, Google Flow, PhotoPea, and Pompeii & Photopia scene workflows.
+> Provenance: Independent outside-orbit derivative kit (`official_canon: false`). Country-level location scope: Canada only (no granular coordinates, regions, or cities). Palette lock: `#141416`, `#18181B`, `#E04836`, `#D97757`.
 
-## Core Markdown Docs
+## Purpose & Capabilities
+Static GitHub Pages knowledge base and bridge manifest repository for agents orchestrating `claudia-gemini-kit` and `gemini-claudia-kit/` workflows across Drive staging, NotebookLM, Pomelli, Nano Banana 3, `#GoogleFlow`, Flow Music / Lyria, ProducerAI, Google Colab (`flowAppBridge.ipynb`), and NLE / Google Neon conform.
 
-- [Master Index](./INDEX.md): Complete repository file map and root-extraction layout notes.
-- [Claudia Canon & #D97757 Rules](./md/claudia-canon-d97757.md): Visual constants, #D97757 streak and star clip rules, and reference sheet URLs.
-- [Gemini, Flow & Nano Banana 3 Cues](./md/flow-nanobanana-cues.md): Shot, camera, lighting, and modifier structure for Nano Banana 3 and Google Flow.
-- [Pompeii & Photopia Scene Sets](./md/pompeii-photopia-sets.md): World profiles, palettes, lighting, and scene modifiers for Pompeii and Photopia.
-- [Gemini Live & Kit Workflow](./md/gemini-live-workflow.md): Live session rules, checkpoint gates, spend controls, and pipeline stages.
-- [Pompeii Set Specification](./sets/pompeii.md): Detailed set rules, camera guidance, and #D97757 lighting notes for Pompeii.
-- [Photopia Set Specification](./sets/photopia.md): Detailed set rules, camera guidance, and #D97757 lighting notes for Photopia.
-- [Canon & Style Modifiers](./modifiers/canon-and-style.md): Standing rules for identity preservation, movement, and budget gates.
-- [Nano Banana Prompt Reminder & Sections](./modifiers/nano-banana-prompt-reminder.md): Reminder to pull wording from the deployed GitHub Pages site and structure prompts into workflow sections.
+## Key Entrypoints
+- [Repository Index](INDEX.md): Root navigation, file map, and agent discovery contract.
+- [Full LLM Reference](llms-full.txt): Expanded technical context, stem buses, and handoff rules.
+- [Kit Landing Page](gemini-claudia-kit/README.md): Outsider Claudette landing page and relative asset slots.
+- [Producer Flow Notes](gemini-claudia-kit/Producer_Flow_Notes.md): Terminology, 4-turn transfer diagram, and stem-bus rules.
+- [Kit Manifest](gemini-claudia-kit/MANIFEST.md): Directory index for the `gemini-claudia-kit/` staging package.
+- [Asset Manifest](gemini-claudia-kit/assets/assets_manifest.json): Local image mapping and provenance metadata.
+- [Project Config](project.json): Knowledge-base build and metadata configuration.
+- [Book Config](book.json): Chapter and publication structure.
 
-## LLM Text Files
+## Bridges & Scripts
+- [Flow Bridge](flow_bridge.py): Python staging/manifest utility.
+- [Live Director Bridge](live_director_bridge.py): Session/director handoff script.
+- [Markdown Loader](md_loader.py): Markdown ingestion helper for static pages.
 
-- [LLM.txt](./llm-txt/LLM.txt): Structured LLM overview and workflow guide.
-- [LLM-Full.txt](./llm-txt/LLM-Full.txt): Detailed full-text reference across all docs, sets, and modifiers.
-- [Canon & Modifiers (.txt)](./llm-txt/d97757-canon-and-modifiers.txt): Plain-text reference for Claudia's #D97757 constants and prompt guardrails.
-- [Pompeii & Photopia Sets & Cues (.txt)](./llm-txt/pompeii-photopia-sets-and-cues.txt): Plain-text reference for Pompeii and Photopia cues and modifiers.
-
-## Full Corpus
-
-- [Full Consolidated Knowledge](./llms-full.txt): Complete single-file Markdown export of all project notes and playbooks.
+## Stem Buses & Guardrails
+- `Bus1_Bed`: Instrumental bed and room tone.
+- `Bus2_HitsFoley`: Timecoded stingers, impacts, and foley.
+- `Bus3_VOSnark`: Dry narration and `[SNARK_FLAG]` (`VERIFIED: false`) stingers.
+- `Bus4_Tail`: Chapter tails, slates, and conform decay.
+- Agents must preserve `official_canon: false` on derivatives, avoid `"Official"` or `"SlopCore"` claims, and emit country-level `Canada` only.
