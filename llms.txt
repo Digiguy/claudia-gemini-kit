@@ -1,15 +1,16 @@
-# claudia-gemini-kit (GeminiClaudiaKit)
+# claudia-gemini-kit (Claudia Gemini Kit)
 
 > Provenance: Independent outside-orbit derivative kit (`official_canon: false`). Country-level location scope: Canada only (no granular coordinates, regions, or cities). Palette lock: `#141416`, `#18181B`, `#E04836`, `#D97757`.
 
 ## Purpose & Capabilities
-Static GitHub Pages knowledge base and bridge manifest repository for agents orchestrating `claudia-gemini-kit` and `gemini-claudia-kit/` workflows across Drive staging, NotebookLM, Pomelli, Nano Banana 3, `#GoogleFlow`, Flow Music / Lyria, ProducerAI, Google Colab (`flowAppBridge.ipynb`), and NLE / Google Neon conform.
+Static GitHub Pages knowledge base and bridge manifest repository for agents orchestrating `claudia-gemini-kit` and `gemini-claudia-kit/` workflows across Drive staging (`.GeminIChat/Claudia Gemini Kit`), NotebookLM, Pomelli, Nano Banana 3, `#GoogleFlow`, Flow Music / Lyria, ProducerAI, Google Colab (`flowAppBridge.ipynb`), and NLE / Google Neon conform.
 
 ## Key Entrypoints
 - [Repository Index](INDEX.md): Root navigation, file map, and agent discovery contract.
 - [Full LLM Reference](llms-full.txt): Expanded technical context, stem buses, and handoff rules.
 - [Kit Landing Page](gemini-claudia-kit/README.md): Outsider Claudette landing page and relative asset slots.
 - [Producer Flow Notes](gemini-claudia-kit/Producer_Flow_Notes.md): Terminology, 4-turn transfer diagram, and stem-bus rules.
+- [Reference Note](gemini-claudia-kit/ref.md): Lowercase GitHub Pages URL, Drive folder mapping, and stem-bus summary.
 - [Kit Manifest](gemini-claudia-kit/MANIFEST.md): Directory index for the `gemini-claudia-kit/` staging package.
 - [Asset Manifest](gemini-claudia-kit/assets/assets_manifest.json): Local image mapping and provenance metadata.
 - [Project Config](project.json): Knowledge-base build and metadata configuration.
