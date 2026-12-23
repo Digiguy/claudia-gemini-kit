@@ -10,9 +10,10 @@
 ## Repository Capabilities
 - **Static GitHub Pages Knowledge Base:** `index.html`, `book.json`, `project.json`, `md_loader.py`, `md/`, `sets/`, `modifiers/`, `llm-txt/`.
 - **Bridge & Orchestration Scripts:** `flow_bridge.py`, `live_director_bridge.py` (paired with Drive-mounted Colab staging in `flowAppBridge.ipynb`).
-- **GeminiClaudiaKit Package (`gemini-claudia-kit/`):**
+- **Claudia Gemini Kit Package (`gemini-claudia-kit/`):**
   - `README.md` — Outsider Claudette landing page and relative asset slots.
   - `Producer_Flow_Notes.md` — Terminology, 4-turn transfer diagram, and `Bus1_Bed`–`Bus4_Tail` glossary.
+  - `ref.md` — Canonical reference note matching Google Drive `Claudia Gemini Kit/ref.md`.
   - `MANIFEST.md` — Package file summary.
   - `assets/assets_manifest.json` — Local image mapping for `banner-outsider-claudette.png`, `mockup-stems.png`, and `mockup-flow-queue.png`.
 
