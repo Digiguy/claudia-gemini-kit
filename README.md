@@ -1,6 +1,3 @@
-
-
-
 Outsider Claudette — GeminiClaudiaKit
 Provenance Lock: Independent outside-orbit creation (official_canon: false). No official canon affiliation, no "Official" or "SlopCore" piggybacking, and country-level Canada provenance only (zero provinces, regions, cities, coordinates, or addresses).
 Landing Banner & Dark-Mode UI Mockups
