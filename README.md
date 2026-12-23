@@ -1,15 +1,12 @@
 
 
 
-title: Outsider Claudette — Claudia Gemini Kit Repository Landing README kit: Claudia Gemini Kit root: .GeminIChat/Claudia Gemini Kit official_canon: false country: Canada Tags: [outsider-claudette, readme, claudia-gemini-kit, nano-banana-3, stems, canada-only]
-Outsider Claudette — Claudia Gemini Kit
+Outsider Claudette — GeminiClaudiaKit
 Provenance Lock: Independent outside-orbit creation (official_canon: false). No official canon affiliation, no "Official" or "SlopCore" piggybacking, and country-level Canada provenance only (zero provinces, regions, cities, coordinates, or addresses).
 Landing Banner & Dark-Mode UI Mockups
-Download the generated Nano Banana / Recraft assets locally into claudia-gemini-kit/assets/ before publishing on GitHub Pages so image paths resolve cleanly:
-
-	•	Banner / Workflow Infographic (16:9): assets/banner-outsider-claudette.png
-	•	Dark-Mode Mockup 1 (Stem Bus Bridge & Hashes): assets/mockup-stems.png
-	•	Dark-Mode Mockup 2 (Flow Spotting & Import Queue): assets/mockup-flow-queue.png
+	•	Banner / Workflow Infographic (Nano Banana 2.1 / 3 family): https://img.recraft.ai/NaYgfIQ8kt-k0gSCEhNZTVUpX1Hu_K1NXInRi6Fctts/raw:1/plain/abs://prod/images/b9bab428-ef80-407c-b407-cbb244b21b11
+	•	Dark-Mode Mockup 1 (Stem Bus Bridge & Hashes): https://img.recraft.ai/6XS4GfYJN-v3dy4BlBHS7D66c2sd3ff5Gzs6B1m__eI/raw:1/plain/abs://prod/images/692f0f12-3984-4ec7-a3bc-d5f8c33d95fd
+	•	Dark-Mode Mockup 2 (Flow Spotting & Import Queue): https://img.recraft.ai/Eie7pLB918T3ZHbeXYRNJEEzoXdHUw3IQqrSqrwdZPQ/raw:1/plain/abs://prod/images/f7904649-9c4b-4c64-a7cd-0610f1f3829e
 App-to-App Workflow (Refined)
 Google Drive (.GeminIChat/INDEX.md)
    ├──▶ NotebookLM (Act/Chapter Treatments & Continuity)
@@ -29,4 +26,4 @@ Stem Buses & Guardrails
 	•	Bus 2 — Hits & Foley (Bus2_HitsFoley): Brass stingers, footsteps, and vault impacts spotted to #GoogleFlow.
 	•	Bus 3 — VO & Snark (Bus3_VOSnark): Isolated dry narration and [SNARK_FLAG] (VERIFIED: false) stingers.
 	•	Bus 4 — Ident & Tail (Bus4_Tail): Chapter tails and ledger slates for NLE / Google Neon conform.
-	•	Reference Notes: See Producer_Flow_Notes_V2.md in this folder.
+	•	Reference Notes: See Producer_Flow_Notes.md in this folder.
