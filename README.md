@@ -1,26 +1,34 @@
-Outsider Claudette — GeminiClaudiaKit
-Provenance Lock: Independent outside-orbit creation (official_canon: false). No official canon affiliation, no "Official" or "SlopCore" piggybacking, and country-level Canada provenance only (zero provinces, regions, cities, coordinates, or addresses).
-Landing Banner & Dark-Mode UI Mockups
-	•	Banner / Workflow Infographic (Nano Banana 2.1 / 3 family): https://img.recraft.ai/NaYgfIQ8kt-k0gSCEhNZTVUpX1Hu_K1NXInRi6Fctts/raw:1/plain/abs://prod/images/b9bab428-ef80-407c-b407-cbb244b21b11
-	•	Dark-Mode Mockup 1 (Stem Bus Bridge & Hashes): https://img.recraft.ai/6XS4GfYJN-v3dy4BlBHS7D66c2sd3ff5Gzs6B1m__eI/raw:1/plain/abs://prod/images/692f0f12-3984-4ec7-a3bc-d5f8c33d95fd
-	•	Dark-Mode Mockup 2 (Flow Spotting & Import Queue): https://img.recraft.ai/Eie7pLB918T3ZHbeXYRNJEEzoXdHUw3IQqrSqrwdZPQ/raw:1/plain/abs://prod/images/f7904649-9c4b-4c64-a7cd-0610f1f3829e
-App-to-App Workflow (Refined)
-Google Drive (.GeminIChat/INDEX.md)
-   ├──▶ NotebookLM (Act/Chapter Treatments & Continuity)
-   ├──▶ Pomelli (#141416/#18181B, #E04836, #D97757 Palette Lock)
-   └──▶ Nano Banana 3 (cel_noir_30pack Plates & Turnarounds)
-           │
-           ▼  Turn 2: Spot & Score
-       #GoogleFlow  ◀──▶  Flow Music / Lyria & ProducerAI
-           │                (Bus1_Bed .. Bus4_Tail)
-           ▼  Turn 3: Stage & Hash
-       Google Colab (flowAppBridge.ipynb -> bridge_manifest.json)
-           │
-           ▼  Turn 4: Conform & Stamp
-       NLE / Google Neon  ──▶  Provenance_Ledger/Release_Ledger.md
-Stem Buses & Guardrails
-	•	Bus 1 — Bed (Bus1_Bed): Rights-safe instrumental pulse and room tone.
-	•	Bus 2 — Hits & Foley (Bus2_HitsFoley): Brass stingers, footsteps, and vault impacts spotted to #GoogleFlow.
-	•	Bus 3 — VO & Snark (Bus3_VOSnark): Isolated dry narration and [SNARK_FLAG] (VERIFIED: false) stingers.
-	•	Bus 4 — Ident & Tail (Bus4_Tail): Chapter tails and ledger slates for NLE / Google Neon conform.
-	•	Reference Notes: See Producer_Flow_Notes.md in this folder.
+---
+title: Outsider Claudette - Claudia Gemini Kit
+kit: Claudia Gemini Kit
+root: .GeminIChat/Claudia Gemini Kit
+official_canon: false
+country: Canada
+Tags: [outsider-claudette, readme, claudia-gemini-kit, nano-banana-3, stems, canada-only]
+---
+
+# Outsider Claudette — Claudia Gemini Kit
+
+> **Provenance Lock:** Independent outside-orbit creation (`official_canon: false`). No official canon affiliation, no "Official" or "SlopCore" piggybacking, and country-level **Canada** provenance only.
+
+## Overview
+Static GitHub Pages knowledge base and bridge manifest repository for **Claudia Gemini Kit** workflows across Google Drive (`.GeminIChat/Claudia Gemini Kit`), NotebookLM, Pomelli (`#141416`, `#18181B`, `#E04836`, `#D97757`), Nano Banana 3, `#GoogleFlow`, Flow Music / Lyria, ProducerAI, Google Colab (`flowAppBridge.ipynb`), and NLE / Google Neon conform.
+
+## Key Entrypoints
+- [`INDEX.md`](INDEX.md) — Root navigation, file map, and agent discovery contract.
+- [`llms.txt`](llms.txt) / [`llms-full.txt`](llms-full.txt) — Compact and expanded agent context.
+- [`gemini-claudia-kit/README.md`](gemini-claudia-kit/README.md) — Kit landing page and relative asset slots.
+- [`gemini-claudia-kit/Producer_Flow_Notes.md`](gemini-claudia-kit/Producer_Flow_Notes.md) — Terminology, 4-turn transfer diagram, and stem-bus rules.
+- [`gemini-claudia-kit/ref.md`](gemini-claudia-kit/ref.md) — Canonical reference note matching Google Drive.
+- [`gemini-claudia-kit/MANIFEST.md`](gemini-claudia-kit/MANIFEST.md) — Directory index for the staging package.
+
+## Stem Buses
+- **`Bus1_Bed`** — Rights-safe instrumental pulse and room tone.
+- **`Bus2_HitsFoley`** — Brass stingers, footsteps, and vault impacts spotted to `#GoogleFlow`.
+- **`Bus3_VOSnark`** — Isolated dry narration and `[SNARK_FLAG]` (`VERIFIED: false`) stingers.
+- **`Bus4_Tail`** — Chapter tails and ledger slates for NLE / Google Neon conform.
+
+## Assets (`gemini-claudia-kit/assets/`)
+- `assets/banner-outsider-claudette.png` — 16:9 workflow banner
+- `assets/mockup-stems.png` — Dark-mode stem bus bridge mockup
+- `assets/mockup-flow-queue.png` — Dark-mode Flow spotting and import queue mockup
